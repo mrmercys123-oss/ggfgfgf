@@ -1,0 +1,10 @@
+{
+  "item.godpower.power_scroll": "Scroll of Material Power",
+  "item.godpower.lightning_staff": "Lightning Staff",
+  "item.godpower.teleport_staff": "Teleport Staff",
+  "item.godpower.healing_crystal": "Healing Crystal",
+  "key.godpower.use": "Use power",
+  "key.godpower.select": "Select power",
+  "key.godpower.vanish": "Vanish target",
+  "category.godpower": "GodPower"
+}

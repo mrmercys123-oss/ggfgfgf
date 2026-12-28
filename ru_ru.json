@@ -1,0 +1,10 @@
+{
+  "item.godpower.power_scroll": "Свиток материальной силы",
+  "item.godpower.lightning_staff": "Посох молний",
+  "item.godpower.teleport_staff": "Посох телепортации",
+  "item.godpower.healing_crystal": "Кристалл исцеления",
+  "key.godpower.use": "Применить силу",
+  "key.godpower.select": "Выбрать способность",
+  "key.godpower.vanish": "Стереть цель",
+  "category.godpower": "GodPower"
+}
